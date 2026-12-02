@@ -69,4 +69,4 @@ Implement shopping cart features
 Integrate backend and database support
 
 Add user authentication and payment gateway
-
+here is the link... check it out [https://nostra-project-chi.vercel.app/]
